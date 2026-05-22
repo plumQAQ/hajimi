@@ -1,0 +1,1 @@
+const pptxgen = require('pptxgenjs'); const pptx=new pptxgen(); pptx.layout='LAYOUT_WIDE'; let s=pptx.addSlide(); s.addShape(pptx.ShapeType.line,{x:1,y:1,w:0,h:.2,line:{color:'000000',width:1}}); s.addText('line',{x:1,y:2,w:2,h:1}); (async()=>{await pptx.writeFile({fileName:'E:/HumanSealDemo/outputs/ppt_optimize/test_line0.pptx'});})();

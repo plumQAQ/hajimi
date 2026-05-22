@@ -1,0 +1,1 @@
+const pptxgen = require('pptxgenjs'); const pptx = new pptxgen(); pptx.layout='LAYOUT_WIDE'; let s=pptx.addSlide(); s.addText('测试内容很多很多很多',{x:1,y:1,w:1,h:.2,fit:'shrink',fontSize:12}); (async()=>{await pptx.writeFile({fileName:'E:/HumanSealDemo/outputs/ppt_optimize/test_fit.pptx'});})();

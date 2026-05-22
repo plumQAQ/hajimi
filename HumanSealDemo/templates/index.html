@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>HumanSeal - AI时代人类确认型安全通信</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div>
+            <h1>HumanSeal</h1>
+            <p>Human-Presence-Bound Secure Communication Demo</p>
+        </div>
+        <div class="top-badge">
+            AI Era Secure Messaging Prototype
+        </div>
+    </header>
+
+    <main class="main-layout">
+        <!-- 左侧：发送者 -->
+        <section class="card sender-card">
+            <div class="card-title">
+                <span class="avatar alice">A</span>
+                <div>
+                    <h2>Alice · Sender</h2>
+                    <p>发送端：消息创建与确认</p>
+                </div>
+            </div>
+
+            <label class="input-label" for="messageInput">请输入要发送的消息</label>
+            <textarea id="messageInput" placeholder="例如：Please send the final project file to Bob."></textarea>
+
+            <div class="button-group">
+                <button id="humanSendBtn" class="btn human-btn">
+                    本人确认并发送
+                </button>
+
+                <button id="aiApprovedBtn" class="btn ai-approved-btn">
+                    AI 辅助后人工确认
+                </button>
+
+                <button id="agentSendBtn" class="btn agent-btn">
+                    AI 代理自动发送
+                </button>
+            </div>
+
+            <div class="hint-box">
+                <strong>设计含义：</strong>
+                <p>
+                    HumanSeal 不是只验证“账号是谁”，而是进一步验证：
+                    <br>
+                    <span>这条消息是否真正经过人类意图确认。</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- 中间：安全处理流程 -->
+        <section class="card process-card">
+            <h2>Secure Communication Pipeline</h2>
+
+            <div class="flow-item">
+                <span class="flow-number">1</span>
+                <div>
+                    <h3>Message Input</h3>
+                    <p>用户或 AI 生成待发送消息</p>
+                </div>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="flow-item">
+                <span class="flow-number">2</span>
+                <div>
+                    <h3>Human Intent Check</h3>
+                    <p>判断是否存在人工确认</p>
+                </div>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="flow-item">
+                <span class="flow-number">3</span>
+                <div>
+                    <h3>Signature & Security Label</h3>
+                    <p>生成安全标签并准备验证</p>
+                </div>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="flow-item">
+                <span class="flow-number">4</span>
+                <div>
+                    <h3>Receiver Verification</h3>
+                    <p>接收端显示可信等级</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 右侧：接收者 -->
+        <section class="card receiver-card">
+            <div class="card-title">
+                <span class="avatar bob">B</span>
+                <div>
+                    <h2>Bob · Receiver</h2>
+                    <p>接收端：安全状态展示</p>
+                </div>
+            </div>
+
+            <div id="receivePanel" class="receive-panel">
+                <p class="empty-title">Waiting for verified message...</p>
+                <p class="empty-desc">
+                    点击左侧任意发送按钮后，
+                    <br>
+                    这里将显示消息内容、发送模式与可信等级。
+                </p>
+            </div>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <span class="dot green"></span>
+                    Human Verified
+                </div>
+                <div class="legend-item">
+                    <span class="dot blue"></span>
+                    AI Assisted + Human Approved
+                </div>
+                <div class="legend-item">
+                    <span class="dot orange"></span>
+                    Autonomous Agent Message
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        HumanSeal Demo · Secure human-human communication in the age of abundant AI
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
